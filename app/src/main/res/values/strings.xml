@@ -1,0 +1,70 @@
+<resources>
+    <string name="app_name">VITA App</string>
+    
+    <!-- Login/Register -->
+    <string name="login_title">Masuk ke VITA App</string>
+    <string name="register_title">Daftar Akun Baru</string>
+    <string name="email_hint">Masukkan email Anda</string>
+    <string name="password_hint">Masukkan kata sandi</string>
+    <string name="confirm_password_hint">Konfirmasi kata sandi</string>
+    <string name="login_button">Masuk</string>
+    <string name="register_button">Daftar</string>
+    <string name="forgot_password">Lupa kata sandi?</string>
+    <string name="no_account">Belum punya akun? Daftar di sini</string>
+    <string name="has_account">Sudah punya akun? Masuk di sini</string>
+    
+    <!-- Main Activity -->
+    <string name="connect_esp32">Hubungkan ke VITA Device</string>
+    <string name="disconnect_esp32">Putuskan Koneksi</string>
+    <string name="scanning">Mencari VITA Device...</string>
+    <string name="connected">Terhubung ke VITA Device</string>
+    <string name="disconnected">Koneksi terputus</string>
+    
+    <!-- Status Messages -->
+    <string name="status_ready">Siap untuk menghubungkan</string>
+    <string name="status_scanning">Mencari perangkat VITA...</string>
+    <string name="status_connecting">Menghubungkan ke perangkat...</string>
+    <string name="status_connected">Berhasil terhubung!</string>
+    <string name="status_error">Terjadi kesalahan</string>
+    
+    <!-- Error Messages -->
+    <string name="error_bluetooth_not_supported">Bluetooth tidak didukung di perangkat ini</string>
+    <string name="error_permission_denied">Izin diperlukan untuk menggunakan fitur ini</string>
+    <string name="error_connection_failed">Gagal menghubungkan ke perangkat</string>
+    <string name="error_device_not_found">Perangkat VITA tidak ditemukan</string>
+    <string name="error_invalid_email">Format email tidak valid</string>
+    <string name="error_password_too_short">Kata sandi minimal 6 karakter</string>
+    <string name="error_passwords_not_match">Kata sandi tidak cocok</string>
+    
+    <!-- Tutorial -->
+    <string name="tutorial_title">Cara Menggunakan VITA App</string>
+    <string name="tutorial_step1">1. Pastikan perangkat VITA dalam jangkauan</string>
+    <string name="tutorial_step2">2. Tekan tombol "Hubungkan ke VITA Device"</string>
+    <string name="tutorial_step3">3. Berikan izin yang diperlukan</string>
+    <string name="tutorial_step4">4. Tunggu hingga terhubung</string>
+    <string name="tutorial_step5">5. Aplikasi akan otomatis mendeteksi guncangan</string>
+    <string name="tutorial_step6">6. Jika terjadi guncangan, SMS darurat akan dikirim</string>
+    
+    <!-- Emergency -->
+    <string name="emergency_title">PERINGATAN DARURAT</string>
+    <string name="emergency_message">Terdeteksi guncangan pada perangkat VITA!\n\nSMS darurat akan dikirim dalam %d detik kecuali dibatalkan.</string>
+    <string name="emergency_cancel">BATALKAN</string>
+    <string name="emergency_sms_sent">SMS darurat telah dikirim</string>
+    <string name="emergency_sms_failed">Gagal mengirim SMS darurat</string>
+    
+    <!-- Permissions -->
+    <string name="permission_bluetooth_title">Izin Bluetooth</string>
+    <string name="permission_bluetooth_message">Aplikasi memerlukan izin Bluetooth untuk menghubungkan ke perangkat VITA</string>
+    <string name="permission_location_title">Izin Lokasi</string>
+    <string name="permission_location_message">Aplikasi memerlukan izin lokasi untuk mencari perangkat Bluetooth</string>
+    <string name="permission_sms_title">Izin SMS</string>
+    <string name="permission_sms_message">Aplikasi memerlukan izin SMS untuk mengirim notifikasi darurat</string>
+    
+    <!-- Common -->
+    <string name="ok">OK</string>
+    <string name="cancel">Batal</string>
+    <string name="retry">Coba Lagi</string>
+    <string name="loading">Memuat...</string>
+    <string name="success">Berhasil</string>
+    <string name="failed">Gagal</string>
+</resources>
